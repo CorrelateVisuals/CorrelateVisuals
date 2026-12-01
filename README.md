@@ -41,7 +41,10 @@ Correlate Visuals develops high-performance simulation and visualization tools. 
 
 ## Showcase: Vulpen
 
-![Vulpen: a node's C++ in the editor, the project's graph, and the triangle it draws](assets/vulpen.png)
+<a href="https://github.com/Vulpen-Studio/Vulpen-GPU"><picture>
+  <source srcset="assets/vulpen.avif" type="image/avif" />
+  <img src="assets/vulpen.png" alt="Vulpen's ide: a node's C++ beside the project's graph and the mirror cubes it ray traces" width="100%" />
+</picture></a>
 
 Vulpen is a Vulkan engine for real-time visuals and GPU compute, where programs are graphs of nodes written in C++ and GLSL. The engine places every Vulkan barrier from the graph's connections, swaps in code changes while the project runs, and can replay any session from its command log.
 
