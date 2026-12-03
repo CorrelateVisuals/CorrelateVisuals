@@ -32,13 +32,6 @@ Correlate Visuals develops high-performance simulation and visualization tools. 
 - Interactive visuals for installations and live performance
 - Knowledge modelling and data visualization
 
-## Interests
-
-- **Emergent systems:** from Conway's Game of Life to simulated societies whose cells produce, trade and build.
-- **Scientific data made visible:** astronomical images, stellar diagrams and point clouds.
-- **Software that lasts:** deterministic results, bounded memory and programs that run for years.
-- **Knowledge as graphs:** structuring texts and ideas so their connections can be explored.
-
 ## Showcase: Vulpen
 
 <a href="https://github.com/Vulpen-Studio/Vulpen-GPU"><picture>
