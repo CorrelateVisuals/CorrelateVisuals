@@ -5,14 +5,15 @@
   Making data and ideas computable, connected and visible.
 </p>
 
+## Vulpen-GPU
+
+**[Vulpen-GPU](https://github.com/Vulpen-Studio/Vulpen-GPU)** is a Vulkan engine for real-time visuals and GPU compute. Write C++ and GLSL, wire them as a graph, and change them while they run. It is open source under the Apache 2.0 license, runs on Linux and Windows, and is developed at [Vulpen Studio](https://github.com/Vulpen-Studio).
+
 <a href="https://github.com/Vulpen-Studio/Vulpen-GPU"><picture>
   <source srcset="assets/vulpen.avif" type="image/avif" />
   <img src="assets/vulpen.png" alt="Vulpen's ide: a node's C++ beside the project's graph and the mirror cubes it ray traces" width="100%" />
 </picture></a>
 
-## Vulpen-GPU
-
-**[Vulpen-GPU](https://github.com/Vulpen-Studio/Vulpen-GPU)** is a Vulkan engine for real-time visuals and GPU compute. Write C++ and GLSL, wire them as a graph, and change them while they run. It is open source under the Apache 2.0 license, runs on Linux and Windows, and is developed at [Vulpen Studio](https://github.com/Vulpen-Studio).
 
 ## Upstream
 
