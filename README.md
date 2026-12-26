@@ -11,7 +11,7 @@
 
 <a href="https://github.com/Vulpen-Studio/Vulpen-GPU"><picture>
   <source srcset="assets/vulpen.avif" type="image/avif" />
-  <img src="assets/vulpen.png" alt="Vulpen's ide: a node's C++ beside the project's graph and the mirror cubes it ray traces" width="100%" />
+  <img src="assets/vulpen.png" alt="Vulpen's ide: the GLSL of a light beside the project's graph and what it ray traces: one light over dark water, mirrored in the waves and in the cubes afloat around it" width="100%" />
 </picture></a>
 
 
